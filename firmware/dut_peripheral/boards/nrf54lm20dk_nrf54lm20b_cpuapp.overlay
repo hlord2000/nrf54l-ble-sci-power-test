@@ -1,0 +1,12 @@
+/* Disable unused peripherals on nRF54LM20 DK DUT for minimum sleep current */
+&uart20 {
+	status = "disabled";
+};
+
+&uart30 {
+	status = "disabled";
+};
+
+&pwm20 {
+	status = "disabled";
+};

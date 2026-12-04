@@ -1,0 +1,10 @@
+# Build outputs and temporary files
+build/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+*.bak
+*.lck
+.venv/
